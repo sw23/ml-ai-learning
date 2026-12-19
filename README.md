@@ -1,5 +1,11 @@
-# ML / AI Learning Path
-Capturing interesting articles, videos, papers, and projects. Enjoy!
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
+    <img alt="ML / AI Learning Path" src=".github/assets/logo-light.svg" width="656">
+  </picture>
+</h1>
+
+<p align="center">Capturing interesting articles, videos, papers, and projects. Enjoy!</p>
 
 ## 2026
 
