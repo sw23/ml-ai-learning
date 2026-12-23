@@ -26,15 +26,15 @@
 - GitHub Copilot Agents able to use MCP server and adb commands to visually test app changes.
 
 ### Feb 14: Added support for WebMCP to fp-conv tool 🛠
-- Added Javascript API calls for [proposed WebMCP protocol](https://github.com/webmachinelearning/webmcp/blob/main/docs/proposal.md) to [fp-conv](https://github.com/sw23/fp-conv/pull/18).
+- Added Javascript API calls for [proposed WebMCP protocol](https://github.com/webmachinelearning/webmcp) to [fp-conv](https://github.com/sw23/fp-conv/pull/18).
 - WebMCP allows AI Agents to leverage web-based tools and APIs in a browser.
 
-## Jan 26: Deep Dive into Maia 200 Architecture 📺
-- [Blog post](https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/) and [video](https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/) detailing the architecture of the Azure Maia 200 AI accelerator chip.
+### Jan 26: Deep Dive into Maia 200 Architecture 📺
+- [Blog post](https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/) detailing the architecture of the Azure Maia 200 AI accelerator chip.
 - [Tech Blog post](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/deep-dive-into-the-maia-200-architecture/4489312) contains a closer look at the design, including details about the enhanced Tensor Core.
 - "An integrated reshaper up‑converts low‑precision formats at line rate prior to computation, ensuring seamless dataflow without introducing bottlenecks."
 
-## Jan 24: Testing Google Antigravity for web development 🛠
+### Jan 24: Testing Google Antigravity for web development 🛠
 - Used [Google Antigravity](https://antigravity.google/) to inspect and clean-up visual aspects of the [fp-conv](https://sw23.github.io/fp-conv/) tool in the browser.
 - Ability to control the browser is promising but I ended up completing the task in VS Code with GitHub Copilot (using manually captured screenshots).
 
@@ -42,7 +42,7 @@
 
 ### Dec 5-12: Google DeepMind - Vibe Code with Gemini 3 Pro in AI Studio 🛠
 - Participated in the [Kaggle DeepMind Hackathon](https://www.kaggle.com/competitions/gemini-3), 1 of 4099 projects submitted.
-- Used [Google Gemini 3 Pro](https://gemini.google/) in [Google AI Studio](https://ai.google.dev/studio) to create cooking science simulator.
+- Used [Google Gemini 3 Pro](https://gemini.google/) in [Google AI Studio](https://aistudio.google.com) to create cooking science simulator.
 
 ### Nov 21: Learn the basics of Google Antigravity 📺
 - Overview of Google Antigravity, featuring AI control of the browser, artifacts, and agent orchestration.
@@ -107,7 +107,7 @@
 - Visualization of multi-headed attention and transformer computations
 - Author [Grant Sanderson](https://www.youtube.com/@GrantSanderson) on [YouTube](https://www.youtube.com/watch?v=KJtZARuO3JY)
 
-### Aug 10: Paper: Mixture of Recusions 📄
+### Aug 10: Paper: Mixture of Recursions 📄
 - [Paper](https://arxiv.org/abs/2507.10524) Proposes a new architecture to reduce training and deployment costs of LLMs
 
 ### Jul 27: Paper: Small Language Models are The Future of Agentic AI 📄
@@ -166,7 +166,7 @@
 ### Jun 7: Assigning GitHub Copilot Work Items 🛠️
 - GitHub Copilot can be assigned tasks and will open Pull Requests
   ([source](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users))
-- [Pull Request: Add button to toggle display of collected coins](https://github.com/sw23/coin-collection-android-US/pull/2)
+- Example pull request: Add button to toggle display of collected coins
 
 ### Jun 2: Advanced Python Projects: Build AI Applications 📚
 - Walks through using Python to build AI applications (1h 47m course)
@@ -187,6 +187,10 @@
 - How Google DeepMind's [AlphaFold](https://deepmind.google/science/alphafold/) advanced protein folding research
 - Author: [Veritasium](https://www.youtube.com/@veritasium) on [YouTube](https://youtu.be/P_fHJIYENdI?si=lRzITfLKfUpST_a0)
 
+### Apr 26: NotebookLM Antique Radio Project 🛠️
+- Uploaded the schematics, specs, and YouTube videos to [NotebookLM](https://notebooklm.ai/) to create an antique radio knowledge base
+- Used NotebookLM to develop a detailed repair guide for the antique vacuum tube radio
+
 ### Apr 22: But what is a neural network? 📺
 - An overview and visualization of how neural networks work
 - Author: [3Blue1Brown](https://www.youtube.com/@3blue1brown) on [YouTube](https://youtu.be/aircAruvnKk?si=XS0veh6P1cFF2AMQ)
@@ -194,10 +198,6 @@
 ### Apr 21: What's next for AI at DeepMind, Google's artificial intelligence lab 📺
 - Interview with Demis Hassabis, CEO of Google DeepMind, about the future of AI
 - Author: [60 Minutes](https://www.youtube.com/@60minutes) on [YouTube](https://youtu.be/1XF-NG_35NE?si=v89S2FJADINIAACy)
-
-### Apr 26: NotebookLM Antique Radio Project 🛠️
-- Uploaded the schematics, specs, and YouTube videos to [NotebookLM](https://notebooklm.ai/) to create an antique radio knowledge base
-- Used NotebookLM to developed a detailed repair guide for the antique vacuum tube radio
 
 ### Mar 22: AI Learns Insane Monopoly Strategies 📺
 - AI applied to Monopoly and the strategies it learns
